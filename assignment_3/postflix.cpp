@@ -48,4 +48,4 @@ int main() {
     cout << "Result: " << s.top();
 
     return 0;
-}
+} 
